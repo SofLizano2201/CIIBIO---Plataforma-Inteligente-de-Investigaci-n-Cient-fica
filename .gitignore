@@ -1,0 +1,41 @@
+# Java / Maven build output
+target/
+*.class
+
+# Vue / Vite dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Local environment configuration (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IntelliJ IDEA local project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code local settings; allow shared tasks and extension recommendations
+.vscode/*
+!.vscode/tasks.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Logs and temporary editor files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
